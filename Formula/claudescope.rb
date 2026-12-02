@@ -1,8 +1,8 @@
 class Claudescope < Formula
   desc "Local, read-only viewer for AI coding-agent transcripts"
   homepage "https://github.com/vladar107/claudescope"
-  url "https://registry.npmjs.org/@vladar107/claudescope/-/claudescope-0.28.0.tgz"
-  sha256 "4d4b51fa70562b971dcff8861d74d4db04c7f99374d69e894a033035b9c7c08f"
+  url "https://registry.npmjs.org/@vladar107/claudescope/-/claudescope-0.29.0.tgz"
+  sha256 "ee18995b8aad6131f6cf8e07eb66c2bf297852033e440c748e86d3185baa2657"
   license "MIT"
 
   depends_on "node"
